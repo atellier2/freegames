@@ -10,7 +10,9 @@ tape dessus pour lancer la partie.
 
 - ✅ **Sudoku** — 3 niveaux de difficulté, grille générée aléatoirement avec
   solution unique, détection des erreurs en temps réel, chronomètre.
-- 🔜 Morpion, 2048, Démineur, Memory, Snake — tuiles réservées, à venir.
+- ✅ **Morpion** — à deux joueurs sur le même téléphone, score entre les
+  manches, ligne gagnante mise en évidence.
+- 🔜 2048, Démineur, Memory, Snake — tuiles réservées, à venir.
 
 ## Développement local
 

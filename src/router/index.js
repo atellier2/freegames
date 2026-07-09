@@ -14,6 +14,11 @@ const router = createRouter({
       name: 'sudoku',
       component: () => import('../views/Sudoku.vue'),
     },
+    {
+      path: '/jeu/morpion',
+      name: 'morpion',
+      component: () => import('../views/Morpion.vue'),
+    },
   ],
   scrollBehavior() {
     return { top: 0 }

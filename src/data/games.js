@@ -11,11 +11,11 @@ export const games = [
   {
     id: 'morpion',
     name: 'Morpion',
-    description: 'Bientôt disponible',
+    description: 'À deux, chacun son tour.',
     icon: '⭕',
     color: '#ec4899',
-    route: null,
-    available: false,
+    route: '/jeu/morpion',
+    available: true,
   },
   {
     id: '2048',
