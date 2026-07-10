@@ -24,6 +24,11 @@ const router = createRouter({
       name: 'takuzu',
       component: () => import('../views/Takuzu.vue'),
     },
+    {
+      path: '/jeu/kenken',
+      name: 'kenken',
+      component: () => import('../views/Kenken.vue'),
+    },
   ],
   scrollBehavior() {
     return { top: 0 }

@@ -27,6 +27,15 @@ export const games = [
     available: true,
   },
   {
+    id: 'kenken',
+    name: 'KenKen',
+    description: 'Additions, soustractions et multiplications en grille.',
+    icon: '➗',
+    color: '#f97316',
+    route: '/jeu/kenken',
+    available: true,
+  },
+  {
     id: '2048',
     name: '2048',
     description: 'Bientôt disponible',
