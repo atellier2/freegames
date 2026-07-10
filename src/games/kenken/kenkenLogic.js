@@ -93,7 +93,6 @@ function pickOperation(values) {
       { op: '×', target: a * b },
       { op: '-', target: max - min },
     ]
-    if (max % min === 0) options.push({ op: '÷', target: max / min })
     return options[Math.floor(Math.random() * options.length)]
   }
 
@@ -144,9 +143,7 @@ function checkCagePartial(cage, grid) {
 
   if (!complete) return true
   const [a, b] = values
-  const max = Math.max(a, b)
-  const min = Math.min(a, b)
-  return cage.op === '-' ? max - min === cage.target : min !== 0 && max % min === 0 && max / min === cage.target
+  return Math.abs(a - b) === cage.target
 }
 
 function countSolutions(size, cages, cageGrid, limit, nodeBudget) {
@@ -257,9 +254,7 @@ export function findConflicts(grid, size, cages) {
       ok = values.reduce((p, v) => p * v, 1) === cage.target
     } else {
       const [a, b] = values
-      const max = Math.max(a, b)
-      const min = Math.min(a, b)
-      ok = cage.op === '-' ? max - min === cage.target : max / min === cage.target
+      ok = Math.abs(a - b) === cage.target
     }
 
     if (!ok) {
