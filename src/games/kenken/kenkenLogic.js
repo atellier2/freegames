@@ -191,19 +191,15 @@ export function generatePuzzle(difficulty = 'moyen') {
   const conf = DIFFICULTIES[difficulty] ?? DIFFICULTIES.moyen
   const { size, maxCageSize } = conf
 
-  let fallback = null
-  for (let attempt = 0; attempt < 25; attempt++) {
+  for (;;) {
     const solution = generateLatinSquare(size)
     const cageCellsList = generateCageRegions(size, maxCageSize)
     const cages = cageCellsList.map((cells, id) => buildCage(id, cells, solution))
     const cageGrid = buildCageGrid(size, cageCellsList)
 
-    if (!fallback) fallback = { size, solution, cages, cageGrid }
-
     const solutions = countSolutions(size, cages, cageGrid, 2, 120000)
     if (solutions === 1) return { size, solution, cages, cageGrid }
   }
-  return fallback
 }
 
 export function cageLabel(cage) {
