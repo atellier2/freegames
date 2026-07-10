@@ -18,6 +18,15 @@ export const games = [
     available: true,
   },
   {
+    id: 'takuzu',
+    name: 'Takuzu',
+    description: 'Remplis la grille de 0 et de 1.',
+    icon: '🧮',
+    color: '#0ea5e9',
+    route: '/jeu/takuzu',
+    available: true,
+  },
+  {
     id: '2048',
     name: '2048',
     description: 'Bientôt disponible',

@@ -19,6 +19,11 @@ const router = createRouter({
       name: 'morpion',
       component: () => import('../views/Morpion.vue'),
     },
+    {
+      path: '/jeu/takuzu',
+      name: 'takuzu',
+      component: () => import('../views/Takuzu.vue'),
+    },
   ],
   scrollBehavior() {
     return { top: 0 }
